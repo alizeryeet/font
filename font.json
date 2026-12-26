@@ -8,15 +8,15 @@
     }
   ],
   "main": {
-    "ggsans-Normal": "https://githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
-    "ggsans-Medium": "https://githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
-    "ggsans-Semibold": "https://githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
-    "ggsans-Bold": "https://githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
-    "ggsans-ExtraBold": "https://githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
-    "NotoSans-Normal": "https://githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
-    "NotoSans-Medium": "https://githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
-    "NotoSans-Semibold": "https://githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
-    "NotoSans-Bold": "https://githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
-    "NotoSans-ExtraBold": "https://githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf"
+    "ggsans-Normal": "https://raw.githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
+    "ggsans-Medium": "https://raw.githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
+    "ggsans-Semibold": "https://raw.githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
+    "ggsans-Bold": "https://raw.githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
+    "ggsans-ExtraBold": "https://raw.githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
+    "NotoSans-Normal": "https://raw.githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
+    "NotoSans-Medium": "https://raw.githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
+    "NotoSans-Semibold": "https://raw.githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
+    "NotoSans-Bold": "https://raw.githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf",
+    "NotoSans-ExtraBold": "https://raw.githubusercontent.com/alizeryeet/font/main/Aurebesh.ttf"
   }
 }
